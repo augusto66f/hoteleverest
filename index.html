@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everest Flat Service</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="container">
+        <img src="img/logo1.png" class="logo" alt="Everest Flat Service">
+        
+        <nav class="nav">
+            <a href="#sobre">Sobre</a>
+            <a href="#galeria">Apartamentos</a>
+            <a href="#reserva">Reservar</a>
+            <a href="#localizacao">Localização</a>
+        </nav>
+        
+        <button class="menu-toggle" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1>Conforto • Sofisticação • Experiência</h1>
+        <p>Everest Flat Service</p>
+        <a href="#reserva" class="btn btn-primary">Reservar Agora</a>
+    </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre" class="section">
+    <div class="container">
+        <h2 class="section-title">Sobre o Hotel</h2>
+        <p class="section-description">
+            Nosso hotel oferece apartamentos modernos, cozinha equipada,
+            Wi-Fi, ar-condicionado, conforto premium e localização estratégica
+            para você aproveitar o melhor da cidade.
+        </p>
+    </div>
+</section>
+
+<!-- GALERIA -->
+<section id="galeria" class="section gallery-section">
+    <div class="container">
+        <h2 class="section-title">Nossos Apartamentos</h2>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="img/WhatsApp Image 2026-01-29 at 22.30.19 (1).jpeg" alt="Apartamento 1">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/WhatsApp Image 2026-01-29 at 22.30.19 (2).jpeg" alt="Apartamento 2">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/WhatsApp Image 2026-01-29 at 22.30.19 (3).jpeg" alt="Apartamento 3">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/WhatsApp Image 2026-01-29 at 22.30.19 (4).jpeg" alt="Apartamento 4">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/WhatsApp Image 2026-01-29 at 22.30.19.jpeg" alt="Apartamento 5">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- RESERVA -->
+<section id="reserva" class="section reserva-section">
+    <div class="container">
+        <h2 class="section-title">Faça sua Reserva</h2>
+        
+        <div class="reserva-card">
+            <div class="form-group">
+                <label for="pessoas">Número de Pessoas</label>
+                <select id="pessoas">
+                    <option value="1">1 Pessoa</option>
+                    <option value="2">2 Pessoas</option>
+                    <option value="3">3 Pessoas</option>
+                    <option value="4">4 Pessoas</option>
+                    <option value="5">5 Pessoas</option>
+                    <option value="6">6 Pessoas</option>
+                    <option value="7">7+ Pessoas</option>
+                </select>
+            </div>
+            
+            <button onclick="enviarWhatsApp()" class="btn btn-whatsapp">
+                <i class="fab fa-whatsapp"></i>
+                Consultar Valores pelo WhatsApp
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<section id="localizacao" class="section">
+    <div class="container">
+        <h2 class="section-title">Nossa Localização</h2>
+        
+        <div class="location-info">
+            <div class="address">
+                <i class="fas fa-map-marker-alt"></i>
+                <p>
+                    Rua Presidente Castelo Branco Qd 30 Lt 8/10<br>
+                    Bairro Turista I, Caldas Novas - GO<br>
+                    CEP: 75690-000
+                </p>
+            </div>
+        </div>
+        
+        <div class="map-container">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3774.9538125978746!2d-48.6342409!3d-17.7386301!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94a736a2497ceab9%3A0x8d79a8f5e7e2e977!2sEverest%20Flat%20Service!5e0!3m2!1spt-BR!2sbr!4v1706573637792!5m2!1spt-BR!2sbr"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            </div>
+            
+            <p>&copy; 2026 Everest Flat Service - Todos os direitos reservados</p>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
